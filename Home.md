@@ -1,1 +1,1 @@
-Welcome to the tModLoader64bit wiki!
+# [Installation Guide](https://github.com/Dradonhunter11/tModLoader64bit/wiki/Installation-Guide)
